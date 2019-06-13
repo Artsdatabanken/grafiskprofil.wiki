@@ -37,3 +37,7 @@
 * #edf4f5; // Aktiv knapp 
 * #fbfbfb; // Header bakgrunn
 
+
+### Andre ting
+* Flate farger (unngå skygger)
+* Ikke avrundede kanter hvis mulig
