@@ -1,4 +1,5 @@
 _**Vær konsistent, vær knapp (less is more) og test brukergrensesnittet.**_
+Pensumdump fra emne ved NTNU
 
 # Input-elementer
 
