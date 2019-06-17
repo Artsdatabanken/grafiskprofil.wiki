@@ -1,4 +1,4 @@
-Dette er et supplement til de faktiske kravene til universell utforming fra emnet på NTNU, som er mer tanker man kan ha i bakhodet for å forenkle arbeidet med UU. 
+Dette er et supplement til de faktiske kravene til universell utforming fra emnet på NTNU, som er mer tanker man kan ha i bakhodet for å forenkle arbeidet med UU. Dette er ikke rettet direkte mot IT, men kan likevel være noe å ha i bakhodet :) 
 
 **Universell utforming:** utforming av produkter, omgivelser, programmer og tjenester på en slik måte at de kan brukes av alle mennesker, i så stor utstrekning som mulig, uten behov for tilpassing og en spesiell utforming. - FN konvensjonen
 
