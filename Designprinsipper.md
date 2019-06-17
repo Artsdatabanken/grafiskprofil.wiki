@@ -7,19 +7,19 @@ Designprinsipper kan benyttes til navigering, organisering av skjerm, lede oppme
 
 Designprinsipper fungerer ofte som ”sjekklister” i designprosessen som kan redusere ressurser (kostnad, tid) og antall iterasjoner i utvikling av nye designløsninger. Generaliserbarhet: Når vi har funnet en god regel, ønsker vi at andre skal bruke den.
 
-# Don Normans prinsipper
+# [Don Normans](https://en.wikipedia.org/wiki/Don_Norman) prinsipper
 
 ## 1. Visibility: "Kan jeg se det?"
 Gjør det lettere for brukeren å oversette mål til aksjoner og å se tilstand. Jo mer synlig funksjonaliteten er, desto mer sannsynlig er det at brukerne forstår hva de kan gjøre.  Funksjoner ute av syne er vanskeligere å finne og skjønne hvordan skal brukes.
 
 ## 2. Affordance:  "Hvordan kan jeg bruke det?"
-Referer til hvilken handling en gjenstand signaliserer. Ting ”inviterer” til visse handlinger. Eksempel: Stolen sier: ”Sitt på meg”.
+Refererer til hvilken handling en gjenstand signaliserer. Ting ”inviterer” til visse handlinger. Eksempel: Stolen sier: ”Sitt på meg”.
 
 * Real affordance: hva kan en aktør faktisk gjøre
 Ofte åpenbart hva vi kan gjøre med dem, og krever ikke læring. F.eks at fysiske gjenstander kan gripes
 
 * Perceived affordance: hva oppfatter en aktør at han kan gjøre
-Grafiske grensesnitt har ikke “retl affordance”, de er virtuelle. I GUI design er det hva brukeren oppfatter av mulige aksjoner som er viktig. F.eks:  Er dette en knapp?
+Grafiske grensesnitt har ikke “real affordance”, de er virtuelle. I GUI design er det hva brukeren oppfatter av mulige aksjoner som er viktig. F.eks:  Er dette en knapp?
 
 * False affordance (feller): Usammenheng melom invitasjon og funksjon
 Ikke sammenheng mellom handlingene objektet inviterer til og faktisk funksjon. f.eks ”Dører” som bare er dekor, labels som ser ut som knapper
@@ -30,7 +30,7 @@ Signaliserer begrensninger i forhold til handlinger. Altså hva som ikke lar seg
 * Fysiske begrensninger: Kroppen og gjenstandens anatomi
 * Kulturelle begrensninger: Konvensjoner som læres.
 * Logiske begrensninger: Resonering
-Kontrollelementers plassering og hva de styrer eller styres av.
+* Kontrollelementers plassering og hva de styrer eller styres av.
 
 ## 4. Feedback : "Hva skjer nå?"
 Informasjon til brukeren om at en handling har blitt utførte og hvilken tilstand systemet har. Gyldige handlinger skal alltid gi feedback. Eksempel: Når du trykker en knapp, forandres rammen, når du du knepper en jakke, sier det ”knepp”. Affordance gir informasjon om handlinger som kan gjøres, mens feedback fullfører dette med hva som hendte. Eksempel: Det ser ut som en knapp og det oppfører seg som en knapp.
@@ -45,14 +45,14 @@ Overføring - sammenhengen mellom kontrollelementer (layout og interaksjon) og d
 * Natural mapping: Layout på kontroll tilsvarer layout på apparat, Sammenheng mellom interaksjon og effekt
 
 ## 6. Consistency : "Har jeg ikke sett dette før?"
-Elementer som ser like ut bør ha samme funksjon. Oppførsel bør være konsistent mht en bestemt oppgave. Dette hjelper brukeren til å bruke tidligere erfaringer med lignende produkter og gjør det enklere å lære. Inkonsistenser gir forvirring da brukere må huske unntak. Eksempel: Konsitens mht konvensjoner  (operativsystemer, kontrollelementer)
+Elementer som ser like ut bør ha samme funksjon. Oppførsel bør være konsistent mht en bestemt oppgave. Dette hjelper brukeren til å bruke tidligere erfaringer med lignende produkter og gjør det enklere å lære. Inkonsistenser gir forvirring da brukere må huske unntak. Eksempel: Konsistens mht konvensjoner  (operativsystemer, kontrollelementer)
 
-# Jacob Nielsen’s 10 brukbarhets-heuristikker
+# [Jacob Nielsen](https://no.wikipedia.org/wiki/Jakob_Nielsen)’s 10 brukbarhets-heuristikker
 
 ## 1. Visibility of system status
 Systemet skal alltid vise brukeren hva som foregår i maskinen, gjennom relevant tilbakemelding innen rimelig tid.
 
-## 2. Match between system and the retl world
+## 2. Match between system and the real world
 Bruk begreper, ord og framstillingsmåte (metaforer) som brukeren forstår. Eksempel:: itunes: Bibliotek med forskjellig medieinnhold og Buttikk for kjøpe innhold
 
 ## 3. User control and freedom
@@ -76,7 +76,7 @@ Shortcuts of autocompletes o.l gjør det lettere for erfarne brukere, men er usy
  Alt som ikke tjener en hensikt skal vekk! Presentere kun data som er nødvendig
 
 ## 9. Error recovery
-Hjelp brukeren unngå feil, og hjelp brukeren håndtere feil. Error recovery. Unngå kodetekst i hjelpevinduer, det forvirrer brukere. Enkelt språk, lettvindt løsning er best.
+Hjelp brukeren unngå feil, og hjelp brukeren håndtere feil. Error recovery. Unngå kodetekst i hjelpevinduer, det forvirrer brukere. Enkelt språk, lettvint løsning er best.
 
 ## 10. Help and documentation
 Lag et godt men enkelt hjelpesystem. Hurtigreferanse, brukermanual.
