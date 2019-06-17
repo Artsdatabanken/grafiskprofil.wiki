@@ -58,3 +58,35 @@ _**Vær konsistent, vær knapp (less is more) og test brukergrensesnittet.**_
 
 Andre element: Inneholder også list boxes, date fields
 
+# Navigasjonselementer
+
+## Sliders
+**Brukes for å sette og/eller vise en verdi innenfor et nummerisk intervall (øvre og nedre grenseverdi).**
+•	Kun for å velge nummeriske verdier. (Ikke ”fugl, katt, hund, kanin og gris").
+•	Ikke spesifikke verdier - kun anslagsvise
+•	Vanskelig å sette spesifikk verdi dersom intervallet har høy granularitet
+•	Krever finmotorikk, spesielt vanskelig i touch-grensesnitt.
+•	Vurdere andre kontrollelementer dersom høy granularitet er nødvendig.
+
+Andre element: icons, pagination, scroll bars
+
+## Informasjonselementer
+
+## Lables
+**brukes for å vise statisk tekst i brukergrensesnitet.**
+
+## Message boxes
+**Brukes for å gi brukeren viktige tilbakemeldinger han/hun må ta stilling til. Bør tydeliggjøre: Hva som har skjetid/vil skje, hvorfor og hva brukeren kan gjøre.**
+
+Andre element:  Tool tips, icons, progress bars, notifications,  modal windows
+
+# Containers
+
+## Tab controls
+**Gjør det mulig å skifte mellom ulike viewes i en gitt kontekst.**
+•	Bruk hvis viktig at brukeren hele tiden må se en bestemt del av brukergrensesnittet
+•	Informasjon og aksjoner som kan gjøres på en tab må logisk høre sammen.
+•	På PC bør Tab-raden bør fortrinnsvis ligge på toppen av panelet.
+•	Begrens antallet tabs!
+
+Andre element: Panels, Accordion
