@@ -1,4 +1,3 @@
-# Designprinsipper
 Notat fra forelesninger om emnet fra NTNU
 **Erfaring og kunnskap, sunn fornuft**
 Designprinsipper kan benyttes til navigering, organisering av skjerm, lede oppmerksomheten, forenkle datainnput.
