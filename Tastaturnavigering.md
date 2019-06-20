@@ -1,6 +1,7 @@
-Ting som er bestemt:
+Ting som er bestemt og vedtatt
 
-# Tastaturnavigering for meny
+# Tastaturnavigering for menyer
 * Man skal navigere seg gjennom Hovedmenyen ved bruk av tab.
 * Undermenyen åpnes med Enter og man navigerer seg ned med tab.
 Anbefalt av Andreas Cederbom (ekspert for universell utforming)
+Årsak er at piltastene benyttes til andre typer navigering i norske hjelpemidler, slik at å ha opp og nedoverpiler vil kunne klusse med dette. 
