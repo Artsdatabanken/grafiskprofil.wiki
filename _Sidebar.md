@@ -1,5 +1,5 @@
 Grafisk Profil
-* [Hjem](https://github.com/Artsdatabanken/grafiskprofil/wiki)
+* [Farger](/Artsdatabanken/grafiskprofil/wiki)
 * [Tastaturnavigering](/Artsdatabanken/grafiskprofil/Tastaturnavigering)
 
 Kilder
