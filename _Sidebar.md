@@ -1,7 +1,6 @@
-* [Home](https://github.com/Artsdatabanken/grafiskprofil/wiki)
-
 Grafisk Profil
-* [Tastaturnavigering]()
+* [Hjem](https://github.com/Artsdatabanken/grafiskprofil/wiki)
+* [Tastaturnavigering](/Tastaturnavigering)
 
 Kilder
 * [Designprinsipper]()
