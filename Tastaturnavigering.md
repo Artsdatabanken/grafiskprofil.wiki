@@ -1,6 +1,6 @@
 Ting som er bestemt og vedtatt
 
-# Tastaturnavigering for menyer
+## Tastaturnavigering for hovedmenyer / navigeringsmenyer
 * Man skal navigere seg gjennom Hovedmenyen ved bruk av tab.
 * Undermenyen åpnes med Enter og man navigerer seg ned med tab.
 
@@ -9,5 +9,6 @@ Ting som er bestemt og vedtatt
 _**Anbefalt av Andreas Cederbom (ekspert for universell utforming).**_
 - Ble bestemt i møte relatert til Artsobservasjoner, Juni 2019, men er gjeldene for alle menyer fremover.
 
-# Tastaturnavigering for underelementer (søkeresultat, droppnedlister og interne elementer) 
+## Tastaturnavigering for underelementer 
+* Dette omfatter f.eks søkeresultat, droppnedlister og interne elementer
 * Her er det anbefalt av generelle retningslinjer å benytte piltaster.
