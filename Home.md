@@ -13,6 +13,7 @@
 * font Secondary:  "Roboto", "sans-serif";
 
 # Rødlista
+![](https://www.artsdatabanken.no/Media/F12336?mode=1280x1280)
 * ![#f03c15](https://placehold.it/15/5A5B5C/000000?text=+) Primary:rgb(90,91,93);
 * ![#f03c15](https://placehold.it/15/990013/000000?text=+) RedPrimary:rgb(153,0,19);
 * ![#f03c15](https://placehold.it/15/D80024/000000?text=+) RedSecondary:rgb(216,0,36);
