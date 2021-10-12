@@ -1,12 +1,26 @@
 # Nåværende grafisk profil
 
-## Farger
-* ![#f03c15](https://placehold.it/15/ffffff/000000?text=+) White: #ffffff;
+## PRIMÆRE Farger
+* White: #ffffff;
 * WhiteRGB:rgb(255,255,255);
-* ![#f03c15](https://placehold.it/15/4c4a48/000000?text=+) TextPrimary: #4c4a48; // rgb(76,74,72);
-* ![#f03c15](https://placehold.it/15/7f726b/000000?text=+) TextSecondary: #7f726b; // rgb(128,115,105);
-* ![#f03c15](https://placehold.it/15/de8608/000000?text=+) TextAccentSecondary: #de8608; // rgb(222,135,9);
-* ![#f03c15](https://placehold.it/15/eb6109/000000?text=+) TextAccentPrimary: #eb6109; // rgb(235,98,9);
+* TextPrimary: #4c4a48; // rgb(76,74,72);
+* TextSecondary: #7f726b; // rgb(128,115,105);
+* TextAccentSecondary: #de8608; // rgb(222,135,9);
+* TextAccentPrimary: #eb6109; // rgb(235,98,9);
+
+## SEKUNDÆRE
+* blå - #35a3b2 (formørket variant: #098293)
+* turkis - #5FB7b1 
+* kald grønn - #71b581
+* varm grønn - #A0BA5b
+* gulgrønn - #d2c160 
+* orangegrønn - #e5b445
+* orangebrun - #e5b445
+* brun - #936649
+* gråbrun - #7F726A
+* medium gråbrun - #A39282
+* lys gråbrun - #CCC2BA
+
 
 ## Font
 * font Primary: "Roboto Condensed", "sans-serif";
