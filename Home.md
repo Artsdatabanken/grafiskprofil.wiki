@@ -1,12 +1,11 @@
 # Nåværende grafisk profil
 
 ## PRIMÆRE Farger
-* White: #ffffff;
-* WhiteRGB:rgb(255,255,255);
-* TextPrimary: #4c4a48; // rgb(76,74,72);
-* TextSecondary: #7f726b; // rgb(128,115,105);
-* TextAccentSecondary: #de8608; // rgb(222,135,9);
-* TextAccentPrimary: #eb6109; // rgb(235,98,9);
+* White: #ffffff; // whiteRGB:rgb(255,255,255);
+* Gråsort - #4c4a48; // rgb(76,74,72); - TextPrimary, primary button osv
+* Gråbrun - #7f726b; // rgb(128,115,105); - TextSecondary: 
+* Gulorange - #de8608; // rgb(222,135,9); - TextAccentSecondary: 
+* Orange - #eb6109; // rgb(235,98,9);- TextAccentPrimary: 
 
 ## SEKUNDÆRE
 * blå - #35a3b2 (formørket variant: #098293)
